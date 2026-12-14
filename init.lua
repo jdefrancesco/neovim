@@ -211,7 +211,7 @@ require("lazy").setup({
 -- General Options
 --------------------------------------------------------
 vim.o.termguicolors = true
-vim.cmd("colorscheme sonokai")
+vim.cmd("colorscheme github_dark")
 
 vim.o.completeopt = "menuone,noselect"
 vim.o.number = true
